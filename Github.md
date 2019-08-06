@@ -1,11 +1,13 @@
 Welcome to the Tutorials wiki!
 
 **Step 1: Join the GitHub Team**
+
 Our GitHub Team URL is https://github.com/ysl-lab (you won’t see other private repositories if you are not a member yet). First, you need to get your own personal GitHub account by signing up at https://github.com/join. After you can successfully be logged in, let your PI (or the GitHub Admin) know about your account name so you can be added to the member list.
 
 After being invited, you will receive the invitation in your email. Accepting it will direct you to the ysl-lab where you could view, edit and contribute to the team repositories.
 
 **Step 2: Install Git**
+
 Apple git comes with Mac, to check your git version:
       
       git --version
@@ -21,6 +23,7 @@ Our school cluster also has git installed, the git version is
 You can also download and install your own git: https://git-scm.com/downloads. Check “git --version” again to make sure the wanted version is seen.
 
 **Step 3: Setup your profile and get familiar with Git commands**
+
 First, you want to set up your profile by entering your name and email:
 
       git config --global user.name "your Full Name"
@@ -39,6 +42,7 @@ https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf
 
 
 **Step 4: Contributing to existing codes**
+
 First clone with HTTPS:
 get the URL of your repository of interest, for example, if you want to use Create-CP-from-seq, go to https://github.com/ysl-lab/Create-CP-from-seq, get its URL from the green button, shown as https://github.com/ysl-lab/Create-CP-from-seq.git
 
